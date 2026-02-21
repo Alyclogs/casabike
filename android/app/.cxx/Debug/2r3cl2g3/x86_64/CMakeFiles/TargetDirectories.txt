@@ -1,0 +1,2 @@
+C:/Users/Karen/AndroidStudioProyects/taller/android/app/.cxx/Debug/2r3cl2g3/x86_64/CMakeFiles/edit_cache.dir
+C:/Users/Karen/AndroidStudioProyects/taller/android/app/.cxx/Debug/2r3cl2g3/x86_64/CMakeFiles/rebuild_cache.dir

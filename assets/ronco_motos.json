@@ -1,0 +1,243 @@
+[
+  {
+    "model": "TR150W",
+    "type": "Scooter",
+    "cilindrada": "150cc",
+    "transmision": "Automática",
+    "aros": "12 pulgadas",
+    "año": 2023,
+    "descripcion": "Scooter diseñada para la ciudad, destacada por su fácil manejo y transmisión automática."
+  },
+  {
+    "model": "RZ250",
+    "type": "Deportiva",
+    "cilindrada": "250cc",
+    "transmision": "Manual",
+    "año": 2022,
+    "descripcion": "Motocicleta deportiva con posición de manejo inclinada y chasis aerodinámico, ideal para conducción dinámica en la ciudad."
+  },
+  {
+    "model": "RCO 200",
+    "type": "Naked",
+    "cilindrada": "200cc",
+    "transmision": "Manual",
+    "año": 2023,
+    "descripcion": "Motocicleta ágil y versátil, diseñada para quienes buscan rapidez y maniobrabilidad en el asfalto."
+  },
+  {
+    "model": "Aggressor 200",
+    "type": "Pistera",
+    "cilindrada": "200cc",
+    "transmision": "Manual",
+    "potencia": "16 HP",
+    "año": 2021,
+    "descripcion": "Moto maniobrable y ligera, ideal para recorrer la ciudad gracias a su amplio giro de timón."
+  },
+  {
+    "model": "RK250",
+    "type": "Deportiva",
+    "cilindrada": "250cc",
+    "transmision": "Manual de 6 velocidades",
+    "año": 2023,
+    "descripcion": "Moto deportiva que combina estilo, agilidad y diseño atractivo, equipada con un motor de 250cc."
+  },
+  {
+    "model": "Classic 150 S1",
+    "type": "Pistera",
+    "cilindrada": "150cc",
+    "transmision": "Manual",
+    "peso": "110 kg",
+    "año": 2022,
+    "descripcion": "Motocicleta compacta y ligera, perfecta para desplazamientos urbanos y evadir el tráfico."
+  },
+  {
+    "model": "Pantera 150R",
+    "type": "Pistera",
+    "cilindrada": "150cc",
+    "transmision": "Manual",
+    "año": 2021,
+    "descripcion": "Modelo destacado por su diseño robusto y eficiencia en consumo de combustible."
+  },
+  {
+    "model": "Pantera 200R",
+    "type": "Pistera",
+    "cilindrada": "200cc",
+    "transmision": "Manual",
+    "año": 2023,
+    "descripcion": "Versión mejorada de la Pantera, ofreciendo mayor potencia y rendimiento."
+  },
+  {
+    "model": "Demolition 250",
+    "type": "Deportiva",
+    "cilindrada": "250cc",
+    "transmision": "Manual",
+    "año": 2022,
+    "descripcion": "Motocicleta de alto rendimiento, diseñada para los amantes de la velocidad y la adrenalina."
+  },
+  {
+    "model": "Dominator 250",
+    "type": "Deportiva",
+    "cilindrada": "250cc",
+    "transmision": "Manual",
+    "año": 2023,
+    "descripcion": "Modelo que combina potencia y diseño agresivo, ideal para rutas urbanas y carreteras."
+  },
+  {
+    "model": "Flex 3.5X",
+    "type": "Eléctrica",
+    "transmision": "Automática",
+    "año": 2023,
+    "descripcion": "Motocicleta eléctrica diseñada para desplazamientos urbanos, ofreciendo una alternativa ecológica y económica."
+  },
+  {
+    "model": "Hick 1.3",
+    "type": "Eléctrica",
+    "transmision": "Automática",
+    "año": 2022,
+    "descripcion": "Modelo eléctrico compacto, ideal para recorridos cortos y movilidad sostenible en la ciudad."
+  },
+  {
+    "model": "La Nave",
+    "type": "Pistera",
+    "cilindrada": "150cc",
+    "transmision": "Manual",
+    "año": 2023,
+    "descripcion": "Motocicleta con diseño futurista y características avanzadas para una experiencia de conducción única."
+  },
+  {
+    "model": "Lauzher 150R",
+    "type": "Pistera",
+    "cilindrada": "150cc",
+    "transmision": "Manual",
+    "año": 2021,
+    "descripcion": "Modelo que destaca por su equilibrio entre rendimiento y economía, adecuado para diversos usos."
+  },
+  {
+    "model": "Pantro 150R",
+    "type": "Pistera",
+    "cilindrada": "150cc",
+    "transmision": "Manual",
+    "año": 2022,
+    "descripcion": "Motocicleta versátil y eficiente, diseñada para ofrecer comodidad y rendimiento en entornos urbanos."
+  },
+    {
+      "model": "Aggressor 200R",
+      "type": "Pistera",
+      "cilindrada": "200cc",
+      "transmision": "Manual",
+      "año": 2023,
+      "descripcion": "Motocicleta diseñada para ofrecer maniobrabilidad y ligereza, ideal para desplazamientos urbanos."
+    },
+    {
+      "model": "Classic 150X",
+      "type": "Pistera",
+      "cilindrada": "150cc",
+      "transmision": "Manual",
+      "año": 2022,
+      "descripcion": "Modelo compacto y ligero, perfecto para evadir el tráfico en la ciudad."
+    },
+    {
+      "model": "Demolition 250X",
+      "type": "Deportiva",
+      "cilindrada": "250cc",
+      "transmision": "Manual",
+      "año": 2023,
+      "descripcion": "Motocicleta de alto rendimiento con diseño agresivo, ideal para los amantes de la velocidad."
+    },
+    {
+      "model": "Dominator 250",
+      "type": "Deportiva",
+      "cilindrada": "250cc",
+      "transmision": "Manual",
+      "año": 2023,
+      "descripcion": "Modelo que combina potencia y estilo, adecuado para rutas urbanas y carreteras."
+    },
+    {
+      "model": "La Nave",
+      "type": "Pistera",
+      "cilindrada": "150cc",
+      "transmision": "Manual",
+      "año": 2022,
+      "descripcion": "Motocicleta con diseño futurista y características avanzadas para una experiencia de conducción única."
+    },
+    {
+      "model": "Lauzher 150R",
+      "type": "Pistera",
+      "cilindrada": "150cc",
+      "transmision": "Manual",
+      "año": 2021,
+      "descripcion": "Modelo que destaca por su equilibrio entre rendimiento y economía, adecuado para diversos usos."
+    },
+    {
+      "model": "Pantera 150R",
+      "type": "Pistera",
+      "cilindrada": "150cc",
+      "transmision": "Manual",
+      "año": 2022,
+      "descripcion": "Motocicleta versátil y eficiente, diseñada para ofrecer comodidad y rendimiento en entornos urbanos."
+    },
+    {
+      "model": "Pantera 200R",
+      "type": "Pistera",
+      "cilindrada": "200cc",
+      "transmision": "Manual",
+      "año": 2023,
+      "descripcion": "Versión mejorada de la Pantera, ofreciendo mayor potencia y rendimiento."
+    },
+    {
+      "model": "Pantro 150R",
+      "type": "Pistera",
+      "cilindrada": "150cc",
+      "transmision": "Manual",
+      "año": 2022,
+      "descripcion": "Motocicleta diseñada para ofrecer una conducción cómoda y eficiente en la ciudad."
+    },
+    {
+      "model": "Pantro 200R",
+      "type": "Pistera",
+      "cilindrada": "200cc",
+      "transmision": "Manual",
+      "año": 2023,
+      "descripcion": "Modelo que combina potencia y diseño atractivo, ideal para desplazamientos urbanos y viajes cortos."
+    },
+    {
+      "model": "Ronsker 200R",
+      "type": "Pistera",
+      "cilindrada": "200cc",
+      "transmision": "Manual",
+      "año": 2021,
+      "descripcion": "Motocicleta que destaca por su diseño robusto y rendimiento eficiente, adecuada para diversos terrenos."
+    },
+    {
+      "model": "X-Plorer 200V1",
+      "type": "Todo Terreno",
+      "cilindrada": "200cc",
+      "transmision": "Manual",
+      "año": 2023,
+      "descripcion": "Modelo diseñado para aventuras off-road, ofreciendo durabilidad y desempeño en terrenos difíciles."
+    },
+    {
+      "model": "X-Plorer 200X",
+      "type": "Todo Terreno",
+      "cilindrada": "200cc",
+      "transmision": "Manual",
+      "año": 2022,
+      "descripcion": "Motocicleta todo terreno con características avanzadas para exploraciones fuera de la carretera."
+    },
+    {
+      "model": "X-Tremo 200R",
+      "type": "Todo Terreno",
+      "cilindrada": "200cc",
+      "transmision": "Manual",
+      "año": 2023,
+      "descripcion": "Modelo robusto y potente, ideal para quienes buscan aventuras en diferentes types de terreno."
+    },
+    {
+      "model": "X-Tremo-A 200",
+      "type": "Todo Terreno",
+      "cilindrada": "200cc",
+      "transmision": "Manual",
+      "año": 2021,
+      "descripcion": "Motocicleta diseñada para ofrecer un rendimiento óptimo en condiciones off-road exigentes."
+    }
+]
